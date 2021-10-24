@@ -1,6 +1,6 @@
 | Requirement  | Test ID | Result  |
 |---|---|---|
-| Get people vaccination data  | 01, 02, 03, 04   | 01, 02, 03, 04, 06, 07: Passed 05: Failed  |
+| Get people vaccination data  | 01, 02, 03, 04, 05, 06, 07   | 01, 02, 03, 04, 06, 07: Passed 05: Failed  |
 
 # Requirements
 ## 1. Get people vaccination data

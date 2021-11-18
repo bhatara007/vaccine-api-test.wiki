@@ -11,4 +11,4 @@
 | 09  | test_get_all_data_status_code  | Get people vaccination data |
 | 10  | test_check_type_of_response_1  | Get people vaccination data |
 | 11  |  test_fetch_data_failed_status_code  | Get people vaccination data |
-| 12  |  test_delete_data_status_code  | delete vaccination data |
+| 12  |  test_delete_data_status_code  | Delete vaccination data |
